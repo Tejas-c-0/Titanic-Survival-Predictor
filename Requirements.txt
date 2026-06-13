@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+# streamlit      → Website
+# pandas         → Data handling
+# numpy          → Numerical operations
+# scikit-learn   → ML models
+# joblib         → Load .pkl model
